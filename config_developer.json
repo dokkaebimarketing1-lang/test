@@ -1,0 +1,23 @@
+{
+    "roi_bounding_box": {
+        "x1": 60,
+        "y1": 164,
+        "x2": 296,
+        "y2": 301,
+        "enabled": true
+    },
+    "input_automation": {
+        "virtual_key_code": "",
+        "key_hold_duration_ms": 500,
+        "action_cooldown_ms": 100
+    },
+    "color_threshold_hsv": {
+        "lower_bound": [20, 100, 200],
+        "upper_bound": [40, 255, 255]
+    },
+    "anti_bot_challenge_solver": {
+        "enabled": false,
+        "solver_type": "directional_ocr",
+        "description": "Automated anti-AFK / anti-bot challenge response module (Planet solver)"
+    }
+}
