@@ -1,0 +1,23 @@
+{
+    "region_of_interest": {
+        "x1": 60,
+        "y1": 164,
+        "x2": 296,
+        "y2": 301,
+        "active": true
+    },
+    "color_filter_hsv": {
+        "floor": [20, 100, 200],
+        "ceil": [40, 255, 255]
+    },
+    "input_simulation": {
+        "trigger_code": "",
+        "press_hold_ms": 500,
+        "cycle_interval_ms": 100
+    },
+    "event_responder": {
+        "enabled": false,
+        "mode": "visual_pattern",
+        "note": "Automated idle-session / challenge-response module"
+    }
+}
