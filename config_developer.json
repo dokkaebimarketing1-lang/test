@@ -15,9 +15,9 @@
         "lower_bound": [20, 100, 200],
         "upper_bound": [40, 255, 255]
     },
-    "anti_bot_challenge_solver": {
+    "event_responder": {
         "enabled": false,
-        "solver_type": "directional_ocr",
-        "description": "Automated anti-AFK / anti-bot challenge response module (Planet solver)"
+        "mode": "visual_pattern",
+        "description": "Automated idle-session / challenge-response module"
     }
 }
